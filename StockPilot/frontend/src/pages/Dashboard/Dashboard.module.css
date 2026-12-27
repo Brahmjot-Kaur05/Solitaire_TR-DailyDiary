@@ -1,0 +1,487 @@
+.dashboard {
+    padding: 30px 32px;
+    color: #202b42;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 27px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #586bd0;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+.subtitle {
+    margin: 9px 0 0;
+    color: #818ba0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.primaryButton {
+    display: inline-flex;
+    min-height: 41px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+    border: 1px solid #4e61ca;
+    border-radius: 8px;
+    background: #4e61ca;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+.primaryButton:hover {
+    background: #3e51b7;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.statCard,
+.contentCard {
+    min-width: 0;
+    border: 1px solid #e8ecf4;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgb(30 45 80 / 3%);
+}
+
+.statCard {
+    padding: 20px;
+}
+
+.cardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.statLabel {
+    color: #7d879c;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.iconBox {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.blue {
+    background: #edf0ff;
+    color: #5266d1;
+}
+
+.green {
+    background: #e7f8ef;
+    color: #218650;
+}
+
+.orange {
+    background: #fff2df;
+    color: #bd7412;
+}
+
+.purple {
+    background: #f2eaff;
+    color: #8657c8;
+}
+
+.statCard h2 {
+    overflow-wrap: anywhere;
+    margin: 17px 0 6px;
+    font-size: clamp(22px, 2vw, 29px);
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.statCard > p {
+    margin: 0;
+    color: #8a93a6;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.contentCard {
+    margin-bottom: 23px;
+    padding: 22px;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.sectionHeader h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 720;
+}
+
+.sectionHeader p {
+    margin: 7px 0 0;
+    color: #8992a5;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.textLink {
+    color: #5266ce;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.textLink:hover {
+    text-decoration: underline;
+}
+
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th {
+    padding: 12px;
+    background: #f8f9fc;
+    color: #7d879b;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.table th:first-child {
+    border-radius: 7px 0 0 7px;
+}
+
+.table th:last-child {
+    border-radius: 0 7px 7px 0;
+}
+
+.table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f5;
+    color: #5d6980;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table td:first-child {
+    color: #27334c;
+    font-weight: 650;
+}
+
+.lowBadge {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: #fff2df;
+    color: #b76e0e;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* Stock movement IN/OUT badges */
+.movementIn,
+.movementOut {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.movementIn {
+    background: #e7f8ef;
+    color: #218650;
+}
+
+.movementOut {
+    background: #fff0e9;
+    color: #c65c30;
+}
+
+.stateText {
+    padding: 20px 0;
+    color: #818ba0;
+    font-size: 12px;
+}
+
+.emptyState {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 0;
+}
+
+.emptyState strong {
+    color: #35415a;
+    font-size: 12px;
+}
+
+.emptyState p {
+    margin: 6px 0 0;
+    color: #8992a5;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.emptyState .primaryButton {
+    margin-left: auto;
+}
+
+.successMark {
+    display: grid;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: #e7f8ef;
+    color: #218650;
+    font-weight: 800;
+}
+
+.errorMessage {
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border: 1px solid #f1c6c6;
+    border-radius: 8px;
+    background: #fff1f1;
+    color: #a52b2b;
+    font-size: 12px;
+}
+
+/* Inventory and business overview sections */
+.overviewSection,
+.businessSection {
+    margin-bottom: 28px;
+}
+
+.overviewHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.overviewHeading h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+}
+
+.overviewHeading p {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--text-secondary, #64748b);
+}
+
+/* Business overview cards */
+.businessGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.businessCard {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid transparent;
+    border-radius: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.businessCard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.07);
+}
+
+.supplierCard {
+    border-top-color: #8b5cf6;
+}
+
+.purchaseCard {
+    border-top-color: #0d9488;
+}
+
+.salesCard {
+    border-top-color: #f59e0b;
+}
+
+.businessIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.supplierIcon {
+    background: #f3e8ff;
+}
+
+.purchaseIcon {
+    background: #ccfbf1;
+}
+
+.salesIcon {
+    background: #fef3c7;
+}
+
+.businessInfo {
+    min-width: 0;
+}
+
+.businessInfo p {
+    margin: 0 0 7px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.businessInfo h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.businessInfo span {
+    display: inline-block;
+    margin-top: 6px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Tablet layout */
+@media (max-width: 1100px) {
+    .statsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .businessGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 20px 13px;
+    }
+
+    .heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .statsGrid {
+        gap: 11px;
+    }
+
+    .statCard {
+        padding: 14px;
+    }
+
+    .statLabel {
+        font-size: 11px;
+    }
+
+    .statCard h2 {
+        font-size: 23px;
+    }
+
+    .contentCard {
+        padding: 16px 12px;
+    }
+
+    .sectionHeader {
+        align-items: flex-start;
+    }
+
+    .table {
+        min-width: 560px;
+    }
+
+    .emptyState {
+        flex-wrap: wrap;
+    }
+
+    .emptyState .primaryButton {
+        margin-left: 0;
+    }
+
+    .businessGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .businessCard {
+        padding: 16px;
+    }
+}

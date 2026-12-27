@@ -1,0 +1,351 @@
+.container {
+    padding: 28px;
+    background: #f8fafc;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 26px;
+    color: #1e293b;
+    margin: 0;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 7px;
+}
+
+.status {
+    background: #e0e7ff;
+    color: #4338ca;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.chatBox {
+    flex: 1;
+    min-height: 400px;
+    max-height: 65vh;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.welcome {
+    margin: auto;
+    text-align: center;
+    max-width: 450px;
+}
+
+.welcome h2 {
+    color: #1e293b;
+}
+
+.welcome p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.userMessage,
+.aiMessage {
+    max-width: 75%;
+    padding: 13px 16px;
+    border-radius: 12px;
+    line-height: 1.5;
+}
+
+.userMessage {
+    align-self: flex-end;
+    background: #e0e7ff;
+    color: #312e81;
+}
+
+.aiMessage {
+    align-self: flex-start;
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.userMessage span,
+.aiMessage span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.userMessage p,
+.aiMessage p {
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+}
+
+.inputArea {
+    display: flex;
+    gap: 12px;
+    background: white;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.inputArea input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.inputArea button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    background: #4f46e5;
+    color: white;
+    cursor: pointer;
+}
+
+.inputArea button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 16px;
+    }
+
+    .header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .userMessage,
+    .aiMessage {
+        max-width: 90%;
+    }
+}
+
+.chatLayout {
+    display: flex;
+    gap: 20px;
+    height: 600px;
+}
+
+.chatSidebar {
+    width: 250px;
+    flex-shrink: 0;
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+
+.newChatButton {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.chatSidebar h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.chatList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.chatItem,
+.activeChatItem {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px;
+    border-radius: 7px;
+}
+
+.activeChatItem {
+    background: #e8efff;
+}
+
+.chatTitle {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.deleteChatButton {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.chatMain {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatMain .chatBox {
+    flex: 1;
+    overflow-y: auto;
+}
+
+@media (max-width: 700px) {
+    .chatLayout {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .chatSidebar {
+        width: 100%;
+        max-height: 200px;
+    }
+
+    .chatMain {
+        min-height: 450px;
+        
+    }
+}
+
+.chatMenuWrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.menuButton {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 23px;
+    line-height: 1;
+    color: #64748b;
+}
+
+.menuButton:hover {
+    background: #e2e8f0;
+}
+
+.chatMenu {
+    position: absolute;
+    right: 0;
+    top: 34px;
+    width: 140px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    z-index: 20;
+    padding: 5px;
+}
+
+.chatMenu button {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.chatMenu button:hover {
+    background: #fee2e2;
+}
+
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.deleteModal {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.deleteModal h3 {
+    margin: 0 0 12px;
+    color: #1e293b;
+}
+
+.deleteModal p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancelButton,
+.confirmDeleteButton {
+    padding: 9px 17px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancelButton {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.confirmDeleteButton {
+    background: #dc2626;
+    color: white;
+}
+
+.confirmDeleteButton:hover {
+    background: #b91c1c;
+}
+

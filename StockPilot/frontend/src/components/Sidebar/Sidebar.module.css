@@ -1,0 +1,200 @@
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 25px 16px 18px;
+    background: #17233d;
+    color: #ffffff;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 8px 27px;
+}
+
+.brandIcon {
+    display: grid;
+    width: 39px;
+    height: 39px;
+    place-items: center;
+    border-radius: 12px;
+    background: #7184f5;
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.brand h2 {
+    margin: 0;
+    font-size: 17px;
+    letter-spacing: -0.4px;
+}
+
+.brand p {
+    margin: 4px 0 0;
+    color: #9caac5;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.workspace {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 10px;
+    border: 1px solid #34415a;
+    border-radius: 10px;
+    background: #202e49;
+}
+
+.workspaceDot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #61d5a0;
+}
+
+.workspace p {
+    margin: 0 0 4px;
+    color: #a9b6ce;
+    font-size: 10px;
+}
+
+.workspace strong {
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.workspaceArrow {
+    margin-left: auto;
+    color: #b4bfd3;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    margin-top: 32px;
+}
+
+.groupLabel {
+    margin: 0 0 11px 10px;
+    color: #8e9cb7;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.2px;
+}
+
+.navGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 11px;
+    border-radius: 8px;
+    color: #c4cee0;
+    font-size: 13px;
+    font-weight: 550;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navLink:hover {
+    background: #263653;
+    color: #ffffff;
+}
+
+.activeLink {
+    background: #3c4f8a;
+    color: #ffffff;
+}
+
+.activeLink:hover {
+    background: #3c4f8a;
+}
+
+.navIcon {
+    display: grid;
+    width: 19px;
+    place-items: center;
+    font-size: 19px;
+}
+
+.sidebarFooter {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: auto;
+    padding: 17px 9px 4px;
+    border-top: 1px solid #34415a;
+}
+
+.helpIcon {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    place-items: center;
+    border: 1px solid #63718b;
+    border-radius: 50%;
+    color: #d8e0ef;
+    font-size: 12px;
+}
+
+.sidebarFooter strong {
+    font-size: 11px;
+}
+
+.sidebarFooter p {
+    margin: 5px 0 0;
+    color: #a9b6ce;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 14px;
+    }
+
+    .brand {
+        padding-bottom: 14px;
+    }
+
+    .workspace,
+    .sidebarFooter {
+        display: none;
+    }
+
+    .navigation {
+        flex-direction: row;
+        gap: 12px;
+        margin-top: 0;
+    }
+
+    .navGroup {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .groupLabel {
+        display: none;
+    }
+
+    .navLink {
+        padding: 10px;
+    }
+}
