@@ -1,0 +1,157 @@
+.signupPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background: #f6f7fb;
+}
+
+.signupCard {
+    width: 100%;
+    max-width: 430px;
+    padding: 42px;
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    text-align: left;
+}
+
+/* Step */
+
+.step {
+    margin: 0 0 20px;
+    color: #888;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Logo */
+
+.logo {
+    margin: 0;
+    color: #222;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.tagline {
+    margin: 5px 0 30px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Heading */
+
+.heading h2 {
+    margin: 0 0 7px;
+    color: #222;
+    font-size: 25px;
+    letter-spacing: -0.4px;
+}
+
+.heading p {
+    margin: 0 0 25px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Form */
+
+.signupCard form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signupCard label {
+    margin-bottom: 7px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.signupCard input {
+    width: 100%;
+    padding: 12px 13px;
+    margin-bottom: 17px;
+    box-sizing: border-box;
+    border: 1px solid #d9dadd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.signupCard input:focus {
+    border-color: #777;
+}
+
+.signupCard input::placeholder {
+    color: #aaa;
+}
+
+/* Continue */
+
+.signupCard form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 3px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signupCard form button:hover {
+    background: #000;
+}
+
+/* Login */
+
+.loginText {
+    margin: 22px 0 0;
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.loginText a {
+    color: #222;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.loginText a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    .signupPage {
+        padding: 20px 15px;
+    }
+
+    .signupCard {
+        padding: 30px 23px;
+        border-radius: 15px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .heading h2 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,277 @@
+.page {
+    min-height: 100vh;
+    padding: 35px 20px 70px;
+    box-sizing: border-box;
+    background: #f6f7fb;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.backButton {
+    margin-bottom: 25px;
+    padding: 9px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    color: #444;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.backButton:hover {
+    background: #f1f2f4;
+}
+
+.header {
+    margin-bottom: 28px;
+}
+
+.label {
+    margin: 0 0 8px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.header h1 {
+    margin: 0 0 8px;
+    color: #222;
+    font-size: 36px;
+    letter-spacing: -1px;
+}
+
+.header > p:last-child {
+    margin: 0;
+    max-width: 620px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card {
+    padding: 35px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+}
+
+.card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formSection {
+    padding: 5px 0 35px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.sectionHeader {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.sectionHeader > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f7f7f8;
+    color: #555;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.sectionHeader h2 {
+    margin: 0 0 5px;
+    color: #222;
+    font-size: 18px;
+}
+
+.sectionHeader p {
+    margin: 0;
+    color: #888;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.fieldGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    margin-bottom: 7px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 13px;
+    border: 1px solid #d9dadd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.field input,
+.field select {
+    height: 43px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: #aaa;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #777;
+}
+
+.field textarea {
+    min-height: 120px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+.fieldGrid .field input,
+.fieldGrid .field select {
+    margin-bottom: 0;
+}
+
+.fileBox {
+    position: relative;
+    min-height: 125px;
+    border: 1px dashed #cfd2d6;
+    border-radius: 10px;
+    background: #fafafa;
+    transition: 0.2s;
+}
+
+.fileBox:hover {
+    background: #f6f6f7;
+    border-color: #999;
+}
+
+.fileBox input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.fileBox label {
+    min-height: 125px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.fileBox strong {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.fileBox span {
+    color: #999;
+    font-size: 11px;
+}
+
+.formActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancelButton,
+.submitButton {
+    padding: 11px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cancelButton {
+    border: 1px solid #ddd;
+    background: white;
+    color: #444;
+}
+
+.cancelButton:hover {
+    background: #f3f4f5;
+}
+
+.submitButton {
+    border: none;
+    background: #222;
+    color: white;
+}
+
+.submitButton:hover {
+    background: #000;
+}
+
+@media (max-width: 650px) {
+    .page {
+        padding: 25px 15px 50px;
+    }
+
+    .card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .fieldGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .formActions {
+        flex-direction: column-reverse;
+    }
+
+    .cancelButton,
+    .submitButton {
+        width: 100%;
+    }
+}

@@ -1,0 +1,609 @@
+.page {
+    min-height: 100vh;
+    background: #f6f7fb;
+    color: #1f2937;
+}
+
+/* Navbar */
+
+.navbar {
+    padding: 18px 55px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8eaf0;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.navActions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navActions span {
+    margin-right: 5px;
+    color: #555;
+    font-size: 14px;
+}
+
+.navActions button {
+    padding: 9px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navActions button:hover {
+    background: #f2f3f5;
+}
+
+/* Main */
+
+.content {
+    max-width: 1150px;
+    margin: auto;
+    padding: 45px 30px 70px;
+}
+
+/* Dashboard Header */
+
+.dashboardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.label {
+    margin: 0 0 8px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.dashboardHeader h2 {
+    margin: 0 0 8px;
+    font-size: 36px;
+    letter-spacing: -1px;
+}
+
+.dashboardHeader p:last-child {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.postButton {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.postButton:hover {
+    background: #000;
+}
+
+/* Stats */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+.statCard {
+    padding: 23px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.statCard span {
+    display: block;
+    margin-bottom: 9px;
+    color: #888;
+    font-size: 12px;
+}
+
+.statCard strong {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Sections */
+
+.section {
+    margin-bottom: 60px;
+}
+
+.sectionHeader {
+    margin-bottom: 20px;
+}
+
+.sectionLabel {
+    margin: 0 0 5px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.sectionHeader h3 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: -0.4px;
+}
+
+/* Posted Items */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+}
+
+.imageContainer {
+    position: relative;
+    height: 190px;
+    background: #f2f3f5;
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.typeBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: white;
+    color: #333;
+    font-size: 11px;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cardContent {
+    padding: 17px;
+}
+
+.category {
+    margin: 0 0 6px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.card h4 {
+    margin: 0 0 9px;
+    font-size: 18px;
+}
+
+.cardContent > p:not(.category) {
+    margin: 6px 0;
+    color: #666;
+    font-size: 13px;
+}
+
+.cardFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.cardFooter button {
+    width: auto;
+    margin: 0;
+    padding: 8px 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.cardFooter button:hover {
+    background: #000;
+}
+
+.statusBadge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: #f1f2f4;
+    color: #555;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Claims */
+
+.claimGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.claimCard {
+    padding: 21px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.claimHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.claimHeader h4 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.claimLabel {
+    margin: 0 0 6px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.claimMessage {
+    margin: 0 0 17px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.claimDetails {
+    padding: 13px 0;
+    margin-bottom: 16px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.claimDetails p {
+    margin: 6px 0;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.claimDetails strong {
+    color: #333;
+}
+
+.claimDetails a {
+    color: #444;
+    text-decoration: none;
+}
+
+.claimDetails a:hover {
+    text-decoration: underline;
+}
+
+.claimCard > button {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.claimCard > button:hover {
+    background: #000;
+}
+
+.claimActions {
+    display: flex;
+    gap: 10px;
+}
+
+.claimActions button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.acceptButton {
+    border: 1px solid #222;
+    background: #222;
+    color: white;
+}
+
+.acceptButton:hover {
+    background: #000;
+}
+
+.rejectButton {
+    border: 1px solid #ddd;
+    background: white;
+    color: #444;
+}
+
+.rejectButton:hover {
+    background: #f2f2f2;
+}
+
+/* Empty State */
+
+.emptyState {
+    padding: 45px 20px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.emptyState h4 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.emptyState p {
+    margin: 0 0 18px;
+    color: #777;
+    font-size: 13px;
+}
+
+.emptyState button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.emptyState button:hover {
+    background: #000;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .claimGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .navActions span {
+        display: none;
+    }
+
+    .content {
+        padding: 35px 18px 50px;
+    }
+
+    .dashboardHeader {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboardHeader h2 {
+        font-size: 30px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 45px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .claimActions {
+        flex-direction: column;
+    }
+}
+.collectionInfo {
+    margin: 18px 0;
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fafafa;
+}
+
+.collectionInfo h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #222;
+}
+
+.collectionInfo p {
+    margin: 7px 0;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.collectionInfo a {
+    color: #333;
+    text-decoration: underline;
+}
+
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+}
+
+.modal {
+    width: 100%;
+    max-width: 450px;
+    padding: 28px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.modal h3 {
+    margin: 0 0 8px;
+    color: #222;
+    font-size: 20px;
+}
+
+.modal > p {
+    margin: 0 0 22px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.modal label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.modal input,
+.modal textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #d9dadd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.modal input {
+    height: 42px;
+}
+
+.modal textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.modal input:focus,
+.modal textarea:focus {
+    border-color: #777;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancelModalButton,
+.confirmAcceptButton {
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cancelModalButton {
+    border: 1px solid #ddd;
+    background: white;
+    color: #444;
+}
+
+.confirmAcceptButton {
+    border: none;
+    background: #222;
+    color: white;
+}
+
+.confirmAcceptButton:hover {
+    background: #000;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        padding: 22px;
+    }
+
+    .modalActions {
+        flex-direction: column-reverse;
+    }
+
+    .cancelModalButton,
+    .confirmAcceptButton {
+        width: 100%;
+    }
+}

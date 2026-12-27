@@ -1,0 +1,136 @@
+.loginPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background: #f6f7fb;
+}
+
+.loginCard {
+    width: 100%;
+    max-width: 430px;
+    padding: 42px;
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    text-align: left;
+}
+
+.logo {
+    margin: 0;
+    color: #222;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.tagline {
+    margin: 5px 0 32px;
+    color: #777;
+    font-size: 13px;
+}
+
+.loginCard h2 {
+    margin: 0 0 23px;
+    color: #222;
+    font-size: 25px;
+    letter-spacing: -0.4px;
+}
+
+.loginCard form {
+    display: flex;
+    flex-direction: column;
+}
+
+.loginCard input {
+    width: 100%;
+    padding: 12px 13px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #d9dadd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.loginCard input:focus {
+    border-color: #777;
+}
+
+.loginCard input::placeholder {
+    color: #aaa;
+}
+
+.loginCard button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 2px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.loginCard button:hover {
+    background: #000;
+}
+
+.signupText {
+    margin: 22px 0 0;
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.adminText {
+    margin: 17px 0 0;
+    padding-top: 17px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.adminText a {
+    color: #666;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signupText a {
+    color: #222;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signupText a:hover,
+.adminText a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .loginPage {
+        padding: 20px 15px;
+    }
+
+    .loginCard {
+        padding: 30px 23px;
+        border-radius: 15px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .loginCard h2 {
+        font-size: 23px;
+    }
+}

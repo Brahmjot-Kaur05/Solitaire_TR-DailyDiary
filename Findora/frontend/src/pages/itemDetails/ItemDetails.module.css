@@ -1,0 +1,354 @@
+.page {
+    min-height: 100vh;
+    background: #f6f7fb;
+    padding: 35px 25px 70px;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.backButton {
+    margin-bottom: 18px;
+    padding: 9px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.backButton:hover {
+    background: #f0f1f3;
+}
+
+/* Main Card */
+
+.card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+}
+
+/* Image */
+
+.imageSection {
+    min-width: 0;
+}
+
+.imageContainer {
+    position: relative;
+    height: 500px;
+    background: #f3f4f6;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.lostBadge,
+.foundBadge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 6px 11px;
+    border-radius: 7px;
+    background: white;
+    color: #333;
+    font-size: 11px;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Details */
+
+.details {
+    padding: 5px 0;
+}
+
+.titleSection {
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.category {
+    margin: 0 0 7px;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.titleSection h1 {
+    margin: 0 0 12px;
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #f1f2f4;
+    color: #555;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Information Grid */
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 23px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.infoGrid div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.infoGrid span {
+    color: #888;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.infoGrid strong {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Description */
+
+.descriptionSection {
+    padding: 22px 0 5px;
+}
+
+.descriptionSection h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.descriptionSection p {
+    margin: 0 0 20px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Claim */
+
+.claimButton {
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px;
+    border: none;
+    border-radius: 9px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.claimButton:hover {
+    background: #000;
+}
+
+.claimBox {
+    margin-top: 20px;
+    padding: 22px;
+    background: #f7f8fa;
+    border: 1px solid #e2e4e8;
+    border-radius: 13px;
+}
+
+.claimBox h3 {
+    margin: 0 0 9px;
+    font-size: 18px;
+}
+
+.claimBox p {
+    margin: 0 0 17px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.claimBox label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.claimBox input {
+    width: 100%;
+    height: 42px;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    border: 1px solid #d5d8dc;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    margin-bottom: 16px;
+}
+
+.claimBox input:focus {
+    border-color: #888;
+}
+
+.claimBox textarea {
+    width: 100%;
+    min-height: 125px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #d5d8dc;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: vertical;
+    outline: none;
+}
+
+.claimBox textarea:focus {
+    border-color: #888;
+}
+
+.claimActions {
+    display: flex;
+    gap: 10px;
+}
+
+.claimActions button {
+    flex: 1;
+    margin-top: 12px;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.claimActions button:hover {
+    background: #000;
+}
+
+.claimActions .cancelButton {
+    background: #777;
+}
+
+.claimActions .cancelButton:hover {
+    background: #666;
+}
+
+/* Messages */
+
+.ownerMessage {
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid #e1e2e5;
+    border-radius: 10px;
+    background: #f7f7f8;
+}
+
+.ownerMessage strong {
+    font-size: 14px;
+}
+
+.ownerMessage p {
+    margin: 6px 0 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.unavailableMessage {
+    margin-top: 20px;
+    padding: 13px;
+    border: 1px solid #e1e2e5;
+    border-radius: 9px;
+    background: #f5f5f6;
+    color: #666;
+    font-size: 13px;
+    text-align: center;
+}
+
+.loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f7fb;
+    color: #666;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .card {
+        grid-template-columns: 1fr;
+    }
+
+    .imageContainer {
+        height: 420px;
+    }
+}
+
+@media (max-width: 600px) {
+    .page {
+        padding: 25px 15px 50px;
+    }
+
+    .card {
+        padding: 18px;
+        gap: 25px;
+        border-radius: 15px;
+    }
+
+    .imageContainer {
+        height: 320px;
+    }
+
+    .titleSection h1 {
+        font-size: 28px;
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .claimActions {
+        flex-direction: column;
+    }
+}

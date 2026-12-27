@@ -1,0 +1,121 @@
+.adminPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background: #f6f7fb;
+}
+
+.adminCard {
+    width: 100%;
+    max-width: 430px;
+    padding: 42px;
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    text-align: left;
+}
+
+.logo {
+    margin: 0;
+    color: #222;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.tagline {
+    margin: 5px 0 32px;
+    color: #777;
+    font-size: 13px;
+}
+
+.adminCard h2 {
+    margin: 0 0 23px;
+    color: #222;
+    font-size: 25px;
+    letter-spacing: -0.4px;
+}
+
+.adminCard form {
+    display: flex;
+    flex-direction: column;
+}
+
+.adminCard input {
+    width: 100%;
+    padding: 12px 13px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #d9dadd;
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.adminCard input:focus {
+    border-color: #777;
+}
+
+.adminCard input::placeholder {
+    color: #aaa;
+}
+
+.adminCard button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 2px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.adminCard button:hover {
+    background: #000;
+}
+
+.userText {
+    margin: 22px 0 0;
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+}
+
+.userText a {
+    color: #222;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.userText a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .adminPage {
+        padding: 20px 15px;
+    }
+
+    .adminCard {
+        padding: 30px 23px;
+        border-radius: 15px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .adminCard h2 {
+        font-size: 23px;
+    }
+}
